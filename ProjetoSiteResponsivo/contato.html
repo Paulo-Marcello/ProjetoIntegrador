@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Sofia-Semijoias</title>
+    <link rel="stylesheet" href="stylePrincipal.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<style>
+
+    .responsive-image {
+        display: block;
+        margin: 0 auto;
+        max-width: 100%;
+        height: auto;
+    }
+</style>
+
+<body>
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="cabecalho-esquerda">
+            <a href="index.html">
+                <img src="imagens/logo.png" alt="Sofia-Semijoias Logo" class="cabecalho__logo">
+            </a>
+            <div class="cabecalho-texto">
+                <p class="texto">Semi Joias que Transformam seu Estilo</p>
+            </div>
+        </div>
+    
+        <div class="cabecalho-acoes">
+            <div id="screen-size" class="screen-size">
+                Sua tela tem <span id="width">---</span> x <span id="height">---</span> pixels
+            </div>
+            <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Alternar modo escuro">
+                🌓
+            </button>
+        </div>
+    </header>
+
+    <!-- Navegação -->
+    <nav class="navegacao">
+        <ul class="navegacao__lista">
+            <li class="navegacao__item"><a href="index.html" class="navegacao__link">Home</a></li>
+            <li class="navegacao__item"><a href="sobre.html" class="navegacao__link">Sobre</a></li>
+            <li class="navegacao__item"><a href="produtos.html" class="navegacao__link">Produtos</a></li>
+            <li class="navegacao__item"><a href="servicos.html" class="navegacao__link">Serviços</a></li>
+            <li class="navegacao__item"><a href="contato.html" class="navegacao__link">Contato</a></li>
+            <li class="navegacao__item"><a href="login.html" class="navegacao__link">Login</a></li>
+        </ul>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Menu">
+        ☰
+    </button>
+
+    <!-- Conteúdo Principal -->
+    <main class="pagina-formulario">
+        <section class="formulario-container">
+            <h2 class="titulo-secao">Cadastro de Cliente</h2>
+            <form id="cadastro-form">
+                <div class="grupo-formulario">
+                    <label for="nome" class="grupo-formulario__rotulo">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" class="grupo-formulario__campo" required>
+                </div>
+                
+                <div class="grupo-formulario">
+                    <label for="email" class="grupo-formulario__rotulo">Email:</label>
+                    <input type="email" id="email" name="email" class="grupo-formulario__campo" required>
+                </div>
+                
+                <div class="grupo-formulario">
+                    <label for="cpf" class="grupo-formulario__rotulo">CPF:</label>
+                    <input type="text" id="cpf" name="cpf" class="grupo-formulario__campo" required>
+                </div>
+                
+                <div class="grupo-formulario">
+                    <label for="endereco" class="grupo-formulario__rotulo">Endereço:</label>
+                    <input type="text" id="endereco" name="endereco" class="grupo-formulario__campo" required>
+                </div>
+                
+                <div class="grupo-formulario">
+                    <label for="complemento" class="grupo-formulario__rotulo">Complemento:</label>
+                    <input type="text" id="complemento" name="complemento" class="grupo-formulario__campo">
+                </div>
+                
+                <div class="grupo-formulario">
+                    <label for="uf" class="grupo-formulario__rotulo">UF:</label>
+                    <select id="uf" name="uf" class="grupo-formulario__campo" required>
+                        <option value="">Selecione seu estado</option>
+                        <option value="AC">Acre</option>
+                        <option value="AL">Alagoas</option>
+                        <option value="AP">Amapá</option>
+                        <option value="AM">Amazonas</option>
+                        <option value="BA">Bahia</option>
+                        <option value="CE">Ceará</option>
+                        <option value="DF">Distrito Federal</option>
+                        <option value="ES">Espírito Santo</option>
+                        <option value="GO">Goiás</option>
+                        <option value="MA">Maranhão</option>
+                        <option value="MT">Mato Grosso</option>
+                        <option value="MS">Mato Grosso do Sul</option>
+                        <option value="MG">Minas Gerais</option>
+                        <option value="PA">Pará</option>
+                        <option value="PB">Paraíba</option>
+                        <option value="PR">Paraná</option>
+                        <option value="PE">Pernambuco</option>
+                        <option value="PI">Piauí</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="RN">Rio Grande do Norte</option>
+                        <option value="RS">Rio Grande do Sul</option>
+                        <option value="RO">Rondônia</option>
+                        <option value="RR">Roraima</option>
+                        <option value="SC">Santa Catarina</option>
+                        <option value="SP">São Paulo</option>
+                        <option value="SE">Sergipe</option>
+                        <option value="TO">Tocantins</option>
+                    </select>
+                </div>
+                
+                <div class="acoes-formulario">
+                    <button type="submit" class="botao">Cadastrar</button>
+                </div>
+            </form>
+        </section>
+    </main>
+            </form>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <p class="texto">&copy; 2025 Sofia-Semijoias - Semi Joias. Todos os direitos reservados.</p>
+        <div class="rodape__redes-sociais">
+            <a href="#" class="rodape__link-social"><img src="imagens/124010.png" alt="Facebook" class="rodape__icone-social"></a>
+            <a href="#" class="rodape__link-social"><img src="imagens/2111463.png" alt="Instagram" class="rodape__icone-social"></a>
+            <a href="#" class="rodape__link-social"><img src="imagens/220236.png" alt="WhatsApp" class="rodape__icone-social"></a>
+        </div>
+    </footer>
+
+    <script>
+        // Function to update image source based on screen width
+        function updateImageSource() {
+            const imageElement = document.getElementById('responsive-image');
+            const screenWidth = window.innerWidth;
+            
+            if (screenWidth > 600) {
+                imageElement.src = 'imagens/desktop.png';
+            } else {
+                imageElement.src = 'imagens/mobile.png';
+            }
+        }
+
+        // Run the function when page loads
+        window.addEventListener('load', updateImageSource);
+        
+        // Also run it when window is resized
+        window.addEventListener('resize', updateImageSource);
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navList = document.querySelector('.navegacao__lista');
+
+            menuToggle.addEventListener('click', function() {
+                navList.classList.toggle('navegacao__lista--ativo');
+                menuToggle.textContent = navList.classList.contains('navegacao__lista--ativo') ? '✕' : '☰';
+            });
+
+            // Fecha o menu ao clicar em um link
+            document.querySelectorAll('.navegacao__link').forEach(link => {
+                link.addEventListener('click', function() {
+                    if (window.innerWidth <= 768) {
+                        navList.classList.remove('navegacao__lista--ativo');
+                        menuToggle.textContent = '☰';
+                    }
+                });
+            });
+        });
+    </script>
+
+    <script>
+        function updateScreenSize() {
+            const widthElement = document.getElementById('width');
+            const heightElement = document.getElementById('height');
+            
+            // Obter dimensões atuais
+            const width = window.innerWidth;
+            const height = window.innerHeight;
+            
+            // Atualizar o conteúdo dos elementos
+            widthElement.textContent = width;
+            heightElement.textContent = height;
+        }
+
+        // Atualizar quando a página carrega
+        window.addEventListener('load', updateScreenSize);
+        
+        // Atualizar quando a janela é redimensionada
+        window.addEventListener('resize', updateScreenSize);
+    </script>
+
+    <script>
+
+        
+        document.querySelector('.menu-toggle')?.addEventListener('click', function() {
+        const menu = document.querySelector('.navegacao__lista');
+        menu.classList.toggle('navegacao__lista--ativo');
+        
+        // Opcional: Muda o ícone para "X" quando aberto
+        this.textContent = menu.classList.contains('navegacao__lista--ativo') ? '✕' : '☰';
+    });
+
+            document.querySelector('.menu-toggle')?.addEventListener('click', function() {
+        const menu = document.querySelector('.navegacao__lista');
+        menu.classList.toggle('navegacao__lista--ativo');
+        
+        // Opcional: Animação de ícone
+        this.textContent = menu.classList.contains('navegacao__lista--ativo') ? '✕' : '☰';
+    });
+
+    // Elementos
+    const darkModeToggle = document.getElementById('dark-mode-toggle');
+    const body = document.body;
+
+    // Verifica preferência do usuário/sistema
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const savedMode = localStorage.getItem('darkMode');
+
+    // Ativa modo escuro se preferido ou salvo
+    if (savedMode === 'enabled' || (prefersDark && savedMode !== 'disabled')) {
+        body.classList.add('modo-escuro');
+        darkModeToggle.textContent = '🌞';
+    }
+
+    // Alternar modo//
+    darkModeToggle.addEventListener('click', () => {
+        body.classList.toggle('modo-escuro');
+        const isDark = body.classList.contains('modo-escuro');
+        
+        darkModeToggle.textContent = isDark ? '🌞' : '🌓';
+        localStorage.setItem('darkMode', isDark ? 'enabled' : 'disabled');
+    });
+        
+    </script>
+
+</body>
+</html>

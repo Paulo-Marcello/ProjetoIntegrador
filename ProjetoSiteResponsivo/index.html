@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sofia-Semijoias - Semi Joias</title>
+    <link rel="stylesheet" href="stylePrincipal.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<style>
+
+    .responsive-image {
+        display: block;
+        margin: 0 auto;
+        max-width: 100%;
+        height: auto;
+    }
+</style>
+
+<body>
+    <!-- Cabeçalho do site -->
+    <header class="cabecalho">
+        <div class="cabecalho-esquerda">
+            <a href="index.html">
+                <img src="imagens/logo.png" alt="Sofia-Semijoias Logo" class="cabecalho__logo">
+            </a>
+            <div class="cabecalho-texto">
+                <p class="texto">Semi Joias que Transformam seu Estilo</p>
+            </div>
+        </div>
+    
+        <div class="cabecalho-acoes">
+            <div id="screen-size" class="screen-size">
+                Sua tela tem <span id="width">---</span> x <span id="height">---</span> pixels
+            </div>
+            <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Alternar modo escuro">
+                🌓
+            </button>
+        </div>
+    </header>
+    <!-- Navegação principal -->
+    <nav class="navegacao">
+        <ul class="navegacao__lista">
+            <li class="navegacao__item"><a href="index.html" class="navegacao__link">Home</a></li>
+            <li class="navegacao__item"><a href="sobre.html" class="navegacao__link">Sobre</a></li>
+            <li class="navegacao__item"><a href="produtos.html" class="navegacao__link">Produtos</a></li>
+            <li class="navegacao__item"><a href="servicos.html" class="navegacao__link">Serviços</a></li>
+            <li class="navegacao__item"><a href="contato.html" class="navegacao__link">Contato</a></li>
+            <li class="navegacao__item"><a href="login.html" class="navegacao__link">Login</a></li>
+        </ul>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Menu">
+        ☰
+    </button>
+
+    <!-- Conteúdo principal -->
+    <main class="principal">
+        <section>
+            <h2 class="titulo-secao">Bem-vindo à Sofia-Semijoias</h2>
+            <p class="texto">Descubra nossa coleção exclusiva de semi joias que combinam elegância e sofisticação a preços acessíveis.</p>
+            <img src="imagens/photo-1728119884623-0a27e6dbf225.avif" alt="Coleção de Semi Joias" class="imagem-conteudo" height="500px" width="500px">
+            <p class="texto">Cada peça é cuidadosamente selecionada para oferecer qualidade e estilo incomparáveis. Explore nossas coleções e encontre o acessório perfeito para complementar seu visual.</p>
+            <a href="produtos.html" class="botao">Conheça Nossos Produtos</a>
+        </section>
+    </main>
+
+    <section class="crud-section">
+        <div class="crud-container">
+            <h2 class="titulo-secao">📋 Lista de Tarefas</h2>
+            
+            <div class="crud-form">
+                <input type="text" id="tarefaInput" placeholder="Digite uma nova tarefa..." class="crud-input">
+                <button onclick="adicionarItem()" class="botao crud-botao">Adicionar</button>
+            </div>
+            
+            <div id="tarefasLista" class="crud-lista"></div>
+            
+            <div id="crudMensagem" class="crud-mensagem"></div>
+        </div>
+
+        <div class="crud-acoes">
+            <button onclick="limparTodasTarefas()" class="botao botao--secundario">
+                🧹 Limpar Todas
+            </button>
+        </div>
+    </section>
+
+    <!-- Rodapé do site -->
+    <footer class="rodape">
+        <p class="texto">&copy; 2025 Sofia Semi-Joias - Semi Joias. Todos os direitos reservados.</p>
+        <div class="rodape__redes-sociais">
+            <a href="#" class="rodape__link-social"><img src="imagens/124010.png" alt="Facebook" class="rodape__icone-social"></a>
+            <a href="#" class="rodape__link-social"><img src="imagens/2111463.png" alt="Instagram" class="rodape__icone-social"></a>
+            <a href="#" class="rodape__link-social"><img src="imagens/220236.png" alt="WhatsApp" class="rodape__icone-social"></a>
+        </div>
+    </footer>
+
+    <script>
+        
+        function updateImageSource() {
+            const imageElement = document.getElementById('responsive-image');
+            const screenWidth = window.innerWidth;
+            
+            if (screenWidth > 600) {
+                imageElement.src = 'imagens/desktop.png';
+            } else {
+                imageElement.src = 'imagens/mobile.png';
+            }
+        }
+
+        
+        window.addEventListener('load', updateImageSource);
+        
+       
+        window.addEventListener('resize', updateImageSource);
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navList = document.querySelector('.navegacao__lista');
+
+            menuToggle.addEventListener('click', function() {
+                navList.classList.toggle('navegacao__lista--ativo');
+                menuToggle.textContent = navList.classList.contains('navegacao__lista--ativo') ? '✕' : '☰';
+            });
+
+            // Fecha o menu ao clicar em um link
+            document.querySelectorAll('.navegacao__link').forEach(link => {
+                link.addEventListener('click', function() {
+                    if (window.innerWidth <= 768) {
+                        navList.classList.remove('navegacao__lista--ativo');
+                        menuToggle.textContent = '☰';
+                    }
+                });
+            });
+        });
+ 
+        function updateScreenSize() {
+            const widthElement = document.getElementById('width');
+            const heightElement = document.getElementById('height');
+            
+            // Obter dimensões atuais
+            const width = window.innerWidth;
+            const height = window.innerHeight;
+            
+            // Atualizar o conteúdo dos elementos
+            widthElement.textContent = width;
+            heightElement.textContent = height;
+        }
+
+        // Atualizar quando a página carrega
+        window.addEventListener('load', updateScreenSize);
+        
+        // Atualizar quando a janela é redimensionada
+        window.addEventListener('resize', updateScreenSize);
+
+         document.querySelector('.menu-toggle')?.addEventListener('click', function() {
+        const menu = document.querySelector('.navegacao__lista');
+        menu.classList.toggle('navegacao__lista--ativo');
+        
+        // Opcional: Muda o ícone para "X" quando aberto
+        this.textContent = menu.classList.contains('navegacao__lista--ativo') ? '✕' : '☰';
+    });
+
+
+            document.querySelector('.menu-toggle')?.addEventListener('click', function() {
+        const menu = document.querySelector('.navegacao__lista');
+        menu.classList.toggle('navegacao__lista--ativo');
+        
+        // Opcional: Animação de ícone
+        this.textContent = menu.classList.contains('navegacao__lista--ativo') ? '✕' : '☰';
+    });
+        </script>
+
+    <script>
+        // Elementos
+        const darkModeToggle = document.getElementById('dark-mode-toggle');
+        const body = document.body;
+
+        // Verifica preferência do usuário/sistema
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const savedMode = localStorage.getItem('darkMode');
+
+        // Ativa modo escuro se preferido ou salvo
+        if (savedMode === 'enabled' || (prefersDark && savedMode !== 'disabled')) {
+            body.classList.add('modo-escuro');
+            darkModeToggle.textContent = '🌞';
+        }
+
+        // Alternar modo
+        darkModeToggle.addEventListener('click', () => {
+            body.classList.toggle('modo-escuro');
+            const isDark = body.classList.contains('modo-escuro');
+            
+            darkModeToggle.textContent = isDark ? '🌞' : '🌓';
+            localStorage.setItem('darkMode', isDark ? 'enabled' : 'disabled');
+        });
+
+        
+    </script>
+
+    <script>
+        // Variáveis globais
+        let tarefas = [];
+        let editandoIndex = -1;
+
+        // Função para carregar tarefas do localStorage
+        function carregarLocalStorage() {
+            const tarefasSalvas = localStorage.getItem('tarefasSofia');
+            if (tarefasSalvas) {
+                tarefas = JSON.parse(tarefasSalvas);
+            }
+        }
+
+        // Função para salvar tarefas no localStorage
+        function salvarLocalStorage() {
+            localStorage.setItem('tarefasSofia', JSON.stringify(tarefas));
+        }
+
+        // Função para adicionar item
+        function adicionarItem() {
+            const input = document.getElementById('tarefaInput');
+            const texto = input.value.trim();
+            
+            // Validação
+            if (!texto) {
+                mostrarMensagem('Por favor, digite uma tarefa!', 'erro');
+                return;
+            }
+            
+            if (tarefas.includes(texto) && editandoIndex === -1) {
+                mostrarMensagem('Esta tarefa já existe na lista!', 'erro');
+                return;
+            }
+            
+            if (editandoIndex === -1) {
+                // Adicionar nova tarefa
+                tarefas.push(texto);
+                mostrarMensagem('Tarefa adicionada com sucesso! ✅', 'sucesso');
+            } else {
+                // Editar tarefa existente
+                tarefas[editandoIndex] = texto;
+                mostrarMensagem('Tarefa atualizada com sucesso! ✏️', 'sucesso');
+                editandoIndex = -1;
+            }
+            
+            input.value = '';
+            salvarLocalStorage();
+            listarItens();
+        }
+
+        // Função para listar itens
+        function listarItens() {
+            const lista = document.getElementById('tarefasLista');
+            
+            if (tarefas.length === 0) {
+                lista.innerHTML = '<div class="crud-vazio">📝 Nenhuma tarefa encontrada. Adicione sua primeira tarefa!</div>';
+                return;
+            }
+            
+            lista.innerHTML = '';
+            
+            tarefas.forEach((tarefa, index) => {
+                const item = document.createElement('div');
+                item.className = 'crud-item';
+                item.innerHTML = `
+                    <span class="crud-texto">${tarefa}</span>
+                    <div class="crud-botoes">
+                        <button class="crud-btn btn-editar" onclick="editarItem(${index})">
+                            ✏️ Editar
+                        </button>
+                        <button class="crud-btn btn-excluir" onclick="removerItem(${index})">
+                            🗑️ Excluir
+                        </button>
+                    </div>
+                `;
+                lista.appendChild(item);
+            });
+        }
+
+        // Função para editar item
+        function editarItem(index) {
+            const input = document.getElementById('tarefaInput');
+            input.value = tarefas[index];
+            input.focus();
+            editandoIndex = index;
+        }
+
+        // Função para remover item
+        function removerItem(index) {
+            if (confirm('Tem certeza que deseja excluir esta tarefa?')) {
+                tarefas.splice(index, 1);
+                salvarLocalStorage();
+                listarItens();
+                mostrarMensagem('Tarefa excluída com sucesso! 🗑️', 'sucesso');
+            }
+        }
+
+        // Função para mostrar mensagens
+        function mostrarMensagem(texto, tipo) {
+            const mensagem = document.getElementById('crudMensagem');
+            mensagem.textContent = texto;
+            mensagem.className = `crud-mensagem mensagem-${tipo}`;
+            
+            setTimeout(() => {
+                mensagem.textContent = '';
+                mensagem.className = 'crud-mensagem';
+            }, 3000);
+        }
+
+        // Adicionar tarefa com Enter
+        document.getElementById('tarefaInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                adicionarItem();
+            }
+        });
+
+        // Inicializar quando a página carregar
+        document.addEventListener('DOMContentLoaded', function() {
+            carregarLocalStorage();
+            listarItens();
+        });
+
+        // Função para limpar todas as tarefas (extra)
+        function limparTodasTarefas() {
+            if (confirm('Tem certeza que deseja limpar todas as tarefas?')) {
+                tarefas = [];
+                salvarLocalStorage();
+                listarItens();
+                mostrarMensagem('Todas as tarefas foram removidas! 🧹', 'sucesso');
+            }
+        }
+    </script>
+
+</body>
+</html>

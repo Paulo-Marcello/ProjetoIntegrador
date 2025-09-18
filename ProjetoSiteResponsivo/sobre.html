@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós - Sofia-Semijoias</title>
+    <link rel="stylesheet" href="stylePrincipal.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<style>
+
+    .responsive-image {
+        display: block;
+        margin: 0 auto;
+        max-width: 100%;
+        height: auto;
+    }
+</style>
+
+<body>
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="cabecalho-esquerda">
+            <a href="index.html">
+                <img src="imagens/logo.png" alt="Sofia-Semijoias Logo" class="cabecalho__logo">
+            </a>
+            <div class="cabecalho-texto">
+                <p class="texto">Semi Joias que Transformam seu Estilo</p>
+            </div>
+        </div>
+    
+        <div class="cabecalho-acoes">
+            <div id="screen-size" class="screen-size">
+                Sua tela tem <span id="width">---</span> x <span id="height">---</span> pixels
+            </div>
+            <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Alternar modo escuro">
+                🌓
+            </button>
+        </div>
+    </header>
+
+    <!-- Navegação -->
+    <nav class="navegacao">
+        <ul class="navegacao__lista">
+            <li class="navegacao__item"><a href="index.html" class="navegacao__link">Home</a></li>
+            <li class="navegacao__item"><a href="sobre.html" class="navegacao__link">Sobre</a></li>
+            <li class="navegacao__item"><a href="produtos.html" class="navegacao__link">Produtos</a></li>
+            <li class="navegacao__item"><a href="servicos.html" class="navegacao__link">Serviços</a></li>
+            <li class="navegacao__item"><a href="contato.html" class="navegacao__link">Contato</a></li>
+            <li class="navegacao__item"><a href="login.html" class="navegacao__link">Login</a></li>
+        </ul>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Menu">
+        ☰
+    </button>
+
+    <!-- Conteúdo Principal - Sobre -->
+    <main class="principal">
+        <section>
+            <h2 class="titulo-secao">Nossa História</h2>
+            <p class="texto">A Sofia-Semijoias nasceu em 2010 com o objetivo de oferecer semi joias de qualidade a preços acessíveis, sem abrir mão do design e da sofisticação.</p>
+            <img src="imagens/vallentina_4_3.webp" alt="Nossa Loja" class="imagem-conteudo" width="400px" height="400px">
+            
+            <h2 class="titulo-secao">Nossa Missão</h2>
+            <p class="texto">Proporcionar às nossas clientes peças exclusivas que realcem sua beleza e personalidade, com materiais de alta qualidade e designs atemporais.</p>
+            
+            <h2 class="titulo-secao">Nossos Valores</h2>
+            <ul class="lista-valores">
+                <li class="lista-valores__item">Qualidade inigualável</li>
+                <li class="lista-valores__item">Design exclusivo</li>
+                <li class="lista-valores__item">Satisfação garantida</li>
+                <li class="lista-valores__item">Atendimento personalizado</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <p class="texto">&copy; 2025 Sofia-Semijoias - Semi Joias. Todos os direitos reservados.</p>
+        <div class="rodape__redes-sociais">
+            <a href="#" class="rodape__link-social"><img src="imagens/124010.png" alt="Facebook" class="rodape__icone-social"></a>
+            <a href="#" class="rodape__link-social"><img src="imagens/2111463.png" alt="Instagram" class="rodape__icone-social"></a>
+            <a href="#" class="rodape__link-social"><img src="imagens/220236.png" alt="WhatsApp" class="rodape__icone-social"></a>
+        </div>
+    </footer>
+
+    <script>
+        // Function to update image source based on screen width
+        function updateImageSource() {
+            const imageElement = document.getElementById('responsive-image');
+            const screenWidth = window.innerWidth;
+            
+            if (screenWidth > 600) {
+                imageElement.src = 'imagens/desktop.png';
+            } else {
+                imageElement.src = 'imagens/mobile.png';
+            }
+        }
+
+        // Run the function when page loads
+        window.addEventListener('load', updateImageSource);
+        
+        // Also run it when window is resized
+        window.addEventListener('resize', updateImageSource);
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navList = document.querySelector('.navegacao__lista');
+
+            menuToggle.addEventListener('click', function() {
+                navList.classList.toggle('navegacao__lista--ativo');
+                menuToggle.textContent = navList.classList.contains('navegacao__lista--ativo') ? '✕' : '☰';
+            });
+
+            // Fecha o menu ao clicar em um link
+            document.querySelectorAll('.navegacao__link').forEach(link => {
+                link.addEventListener('click', function() {
+                    if (window.innerWidth <= 768) {
+                        navList.classList.remove('navegacao__lista--ativo');
+                        menuToggle.textContent = '☰';
+                    }
+                });
+            });
+        });
+    </script>
+
+    <script>
+        function updateScreenSize() {
+            const widthElement = document.getElementById('width');
+            const heightElement = document.getElementById('height');
+            
+            // Obter dimensões atuais
+            const width = window.innerWidth;
+            const height = window.innerHeight;
+            
+            // Atualizar o conteúdo dos elementos
+            widthElement.textContent = width;
+            heightElement.textContent = height;
+        }
+
+        // Atualizar quando a página carrega
+        window.addEventListener('load', updateScreenSize);
+        
+        // Atualizar quando a janela é redimensionada
+        window.addEventListener('resize', updateScreenSize);
+    </script>
+
+    <script>
+
+        
+        document.querySelector('.menu-toggle')?.addEventListener('click', function() {
+        const menu = document.querySelector('.navegacao__lista');
+        menu.classList.toggle('navegacao__lista--ativo');
+        
+        // Opcional: Muda o ícone para "X" quando aberto
+        this.textContent = menu.classList.contains('navegacao__lista--ativo') ? '✕' : '☰';
+    });
+            document.querySelector('.menu-toggle')?.addEventListener('click', function() {
+        const menu = document.querySelector('.navegacao__lista');
+        menu.classList.toggle('navegacao__lista--ativo');
+        
+        // Opcional: Animação de ícone
+        this.textContent = menu.classList.contains('navegacao__lista--ativo') ? '✕' : '☰';
+    });
+    </script>
+
+    <script>
+        // Elementos
+        const darkModeToggle = document.getElementById('dark-mode-toggle');
+        const body = document.body;
+
+        // Verifica preferência do usuário/sistema
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const savedMode = localStorage.getItem('darkMode');
+
+        // Ativa modo escuro se preferido ou salvo
+        if (savedMode === 'enabled' || (prefersDark && savedMode !== 'disabled')) {
+            body.classList.add('modo-escuro');
+            darkModeToggle.textContent = '🌞';
+        }
+
+        // Alternar modo
+        darkModeToggle.addEventListener('click', () => {
+            body.classList.toggle('modo-escuro');
+            const isDark = body.classList.contains('modo-escuro');
+            
+            darkModeToggle.textContent = isDark ? '🌞' : '🌓';
+            localStorage.setItem('darkMode', isDark ? 'enabled' : 'disabled');
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Sofia-Semijoias</title>
+    <link rel="stylesheet" href="stylePrincipal.css">
+    <link rel="stylesheet" href="styleForm.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<style>
+
+    .responsive-image {
+        display: block;
+        margin: 0 auto;
+        max-width: 100%;
+        height: auto;
+    }
+</style>
+
+<body>
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="cabecalho-esquerda">
+            <a href="index.html">
+                <img src="imagens/logo.png" alt="Sofia-Semijoias Logo" class="cabecalho__logo">
+            </a>
+            <div class="cabecalho-texto">
+                <p class="texto">Semi Joias que Transformam seu Estilo</p>
+            </div>
+        </div>
+    
+        <div class="cabecalho-acoes">
+            <div id="screen-size" class="screen-size">
+                Sua tela tem <span id="width">---</span> x <span id="height">---</span> pixels
+            </div>
+            <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Alternar modo escuro">
+                🌓
+            </button>
+        </div>
+    </header>
+
+    <!-- Navegação -->
+    <nav class="navegacao">
+        <ul class="navegacao__lista">
+            <li class="navegacao__item"><a href="index.html" class="navegacao__link">Home</a></li>
+            <li class="navegacao__item"><a href="sobre.html" class="navegacao__link">Sobre</a></li>
+            <li class="navegacao__item"><a href="produtos.html" class="navegacao__link">Produtos</a></li>
+            <li class="navegacao__item"><a href="servicos.html" class="navegacao__link">Serviços</a></li>
+            <li class="navegacao__item"><a href="contato.html" class="navegacao__link">Contato</a></li>
+            <li class="navegacao__item"><a href="login.html" class="navegacao__link">Login</a></li>
+        </ul>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Menu">
+        ☰
+    </button>
+
+    <!-- Conteúdo Principal - Formulário -->
+    <main class="pagina-formulario">
+        <section class="formulario-container">
+            <h2 class="titulo-secao">Crie sua Conta</h2>
+            <form id="cadastro-form">
+                <div class="grupo-formulario">
+                    <label for="nome" class="grupo-formulario__rotulo">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" class="grupo-formulario__campo" required>
+                </div>
+                
+                <div class="grupo-formulario">
+                    <label for="email" class="grupo-formulario__rotulo">Email:</label>
+                    <input type="email" id="email" name="email" class="grupo-formulario__campo" required>
+                </div>
+                
+                <div class="grupo-formulario">
+                    <label for="telefone" class="grupo-formulario__rotulo">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" class="grupo-formulario__campo">
+                </div>
+                
+                <div class="grupo-formulario">
+                    <label for="senha" class="grupo-formulario__rotulo">Senha:</label>
+                    <input type="password" id="senha" name="senha" class="grupo-formulario__campo" required>
+                </div>
+                
+                <div class="grupo-formulario">
+                    <label for="confirmar-senha" class="grupo-formulario__rotulo">Confirmar Senha:</label>
+                    <input type="password" id="confirmar-senha" name="confirmar-senha" class="grupo-formulario__campo" required>
+                </div>
+                
+                <div class="grupo-formulario">
+                    <label for="endereco" class="grupo-formulario__rotulo">Endereço:</label>
+                    <textarea id="endereco" name="endereco" rows="3" class="grupo-formulario__area-texto"></textarea>
+                </div>
+                
+                <div class="grupo-formulario grupo-formulario--checkbox">
+                    <input type="checkbox" id="newsletter" name="newsletter" class="grupo-formulario__campo" checked>
+                    <label for="newsletter" class="grupo-formulario__rotulo">Desejo receber novidades e promoções por email</label>
+                </div>
+                
+                <div class="grupo-formulario grupo-formulario--checkbox">
+                    <input type="checkbox" id="termos" name="termos" class="grupo-formulario__campo" required>
+                    <label for="termos" class="grupo-formulario__rotulo">Li e aceito os <a href="#">Termos de Uso</a> e <a href="#">Política de Privacidade</a></label>
+                </div>
+                
+                <div class="acoes-formulario">
+                    <button type="submit" class="botao">Cadastrar</button>
+                    <a href="login.html" class="botao botao--secundario">Já tenho conta</a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <p class="texto">&copy; 2025 Sofia-Semijoias - Semi Joias. Todos os direitos reservados.</p>
+        <div class="rodape__redes-sociais">
+            <a href="#" class="rodape__link-social"><img src="imagens/124010.png" alt="Facebook" class="rodape__icone-social"></a>
+            <a href="#" class="rodape__link-social"><img src="imagens/2111463.png" alt="Instagram" class="rodape__icone-social"></a>
+            <a href="#" class="rodape__link-social"><img src="imagens/220236.png" alt="WhatsApp" class="rodape__icone-social"></a>
+        </div>
+    </footer>
+
+    <script>
+        // Function to update image source based on screen width
+        function updateImageSource() {
+            const imageElement = document.getElementById('responsive-image');
+            const screenWidth = window.innerWidth;
+            
+            if (screenWidth > 600) {
+                imageElement.src = 'imagens/desktop.png';
+            } else {
+                imageElement.src = 'imagens/mobile.png';
+            }
+        }
+
+        // Run the function when page loads
+        window.addEventListener('load', updateImageSource);
+        
+        // Also run it when window is resized
+        window.addEventListener('resize', updateImageSource);
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navList = document.querySelector('.navegacao__lista');
+
+            menuToggle.addEventListener('click', function() {
+                navList.classList.toggle('navegacao__lista--ativo');
+                menuToggle.textContent = navList.classList.contains('navegacao__lista--ativo') ? '✕' : '☰';
+            });
+
+            // Fecha o menu ao clicar em um link
+            document.querySelectorAll('.navegacao__link').forEach(link => {
+                link.addEventListener('click', function() {
+                    if (window.innerWidth <= 768) {
+                        navList.classList.remove('navegacao__lista--ativo');
+                        menuToggle.textContent = '☰';
+                    }
+                });
+            });
+        });
+    </script>
+
+    <script>
+        function updateScreenSize() {
+            const widthElement = document.getElementById('width');
+            const heightElement = document.getElementById('height');
+            
+            // Obter dimensões atuais
+            const width = window.innerWidth;
+            const height = window.innerHeight;
+            
+            // Atualizar o conteúdo dos elementos
+            widthElement.textContent = width;
+            heightElement.textContent = height;
+        }
+
+        // Atualizar quando a página carrega
+        window.addEventListener('load', updateScreenSize);
+        
+        // Atualizar quando a janela é redimensionada
+        window.addEventListener('resize', updateScreenSize);
+    </script>
+
+    <script>
+        function updateBackground() {
+            const body = document.body;
+            if (window.innerWidth > 600) {
+                body.style.background = '#fff9fb linear-gradient(to bottom, #e6f2ff, #ffffff)';
+            } else {
+                body.style.background = '#fff9fb linear-gradient(to bottom, #e6ffe6, #ffffff)';
+            }
+        }
+
+        window.addEventListener('load', updateBackground);
+        window.addEventListener('resize', updateBackground);
+    </script>
+
+<script>
+    document.getElementById('cadastro-form').addEventListener('submit', function(event) {
+        event.preventDefault();
+        
+        // Obtendo todos os valores usando getElementById conforme solicitado
+        const nome = document.getElementById('nome').value;
+        const email = document.getElementById('email').value;
+        const cpf = document.getElementById('cpf').value;
+        const endereco = document.getElementById('endereco').value;
+        const complemento = document.getElementById('complemento').value;
+        const uf = document.getElementById('uf').value;
+        
+        // Validação básica
+        if (!nome || !email || !cpf || !endereco || !uf) {
+            alert('Por favor, preencha todos os campos obrigatórios!');
+            return;
+        }
+        
+        // Exibindo os dados no console (para demonstração)
+        console.log('Dados do Cliente:');
+        console.log('Nome:', nome);
+        console.log('Email:', email);
+        console.log('CPF:', cpf);
+        console.log('Endereço:', endereco);
+        console.log('Complemento:', complemento || 'Não informado');
+        console.log('UF:', uf);
+        
+        // Feedback para o usuário
+        alert('Cadastro realizado com sucesso!\n\n' +
+              `Nome: ${nome}\n` +
+              `Email: ${email}\n` +
+              `CPF: ${cpf}\n` +
+              `Endereço: ${endereco}\n` +
+              `Complemento: ${complemento || 'Não informado'}\n` +
+              `UF: ${uf}`);
+        
+        // Limpar o formulário
+        this.reset();
+    });
+</script>
+
+    <script>
+        function updateImageSource() {
+            const imageElement = document.getElementById('responsive-image');
+            const screenWidth = window.innerWidth;
+            
+        }
+
+        window.addEventListener('load', updateImageSource);
+        
+
+        window.addEventListener('resize', updateImageSource);
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navList = document.querySelector('.navegacao__lista');
+
+            menuToggle.addEventListener('click', function() {
+                navList.classList.toggle('navegacao__lista--ativo');
+                menuToggle.textContent = navList.classList.contains('navegacao__lista--ativo') ? '✕' : '☰';
+            });
+
+            // Fecha o menu ao clicar em um link
+            document.querySelectorAll('.navegacao__link').forEach(link => {
+                link.addEventListener('click', function() {
+                    if (window.innerWidth <= 768) {
+                        navList.classList.remove('navegacao__lista--ativo');
+                        menuToggle.textContent = '☰';
+                    }
+                });
+            });
+        });
+    </script>   
+
+    <script>
+        function updateScreenSize() {
+            const widthElement = document.getElementById('width');
+            const heightElement = document.getElementById('height');
+            
+            // Obter dimensões atuais
+            const width = window.innerWidth;
+            const height = window.innerHeight;
+            
+            // Atualizar o conteúdo dos elementos
+            widthElement.textContent = width;
+            heightElement.textContent = height;
+        }
+
+        // Atualizar quando a página carrega
+        window.addEventListener('load', updateScreenSize);
+        
+        // Atualizar quando a janela é redimensionada
+        window.addEventListener('resize', updateScreenSize);
+    </script>
+
+    <script>
+        
+
+        
+        document.querySelector('.menu-toggle')?.addEventListener('click', function() {
+        const menu = document.querySelector('.navegacao__lista');
+        menu.classList.toggle('navegacao__lista--ativo');
+        
+        // Opcional: Muda o ícone para "X" quando aberto
+        this.textContent = menu.classList.contains('navegacao__lista--ativo') ? '✕' : '☰';
+    });
+
+            document.querySelector('.menu-toggle')?.addEventListener('click', function() {
+        const menu = document.querySelector('.navegacao__lista');
+        menu.classList.toggle('navegacao__lista--ativo');
+        
+        // Opcional: Animação de ícone
+        this.textContent = menu.classList.contains('navegacao__lista--ativo') ? '✕' : '☰';
+    });
+    </script>
+
+    <script>
+        // Elementos
+        const darkModeToggle = document.getElementById('dark-mode-toggle');
+        const body = document.body;
+
+        // Verifica preferência do usuário/sistema
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const savedMode = localStorage.getItem('darkMode');
+
+        // Ativa modo escuro se preferido ou salvo
+        if (savedMode === 'enabled' || (prefersDark && savedMode !== 'disabled')) {
+            body.classList.add('modo-escuro');
+            darkModeToggle.textContent = '🌞';
+        }
+
+        // Alternar modo
+        darkModeToggle.addEventListener('click', () => {
+            body.classList.toggle('modo-escuro');
+            const isDark = body.classList.contains('modo-escuro');
+            
+            darkModeToggle.textContent = isDark ? '🌞' : '🌓';
+            localStorage.setItem('darkMode', isDark ? 'enabled' : 'disabled');
+        });
+    </script>
+
+</body>
+</html>

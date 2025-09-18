@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Sofia-Semijoias</title>
+    <link rel="stylesheet" href="stylePrincipal.css">
+    <link rel="stylesheet" href="produtos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="cabecalho-esquerda">
+            <a href="index.html">
+                <img src="imagens/logo.png" alt="Sofia-Semijoias Logo" class="cabecalho__logo">
+            </a>
+            <div class="cabecalho-texto">
+                <p class="texto">Semi Joias que Transformam seu Estilo</p>
+            </div>
+        </div>
+    
+        <div class="cabecalho-acoes">
+            <div id="screen-size" class="screen-size">
+                Sua tela tem <span id="width">---</span> x <span id="height">---</span> pixels
+            </div>
+            <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Alternar modo escuro">
+                🌓
+            </button>
+        </div>
+    </header>
+
+    <!-- Navegação -->
+    <nav class="navegacao">
+        <ul class="navegacao__lista">
+            <li class="navegacao__item"><a href="index.html" class="navegacao__link">Home</a></li>
+            <li class="navegacao__item"><a href="sobre.html" class="navegacao__link">Sobre</a></li>
+            <li class="navegacao__item"><a href="produtos.html" class="navegacao__link">Produtos</a></li>
+            <li class="navegacao__item"><a href="servicos.html" class="navegacao__link">Serviços</a></li>
+            <li class="navegacao__item"><a href="contato.html" class="navegacao__link">Contato</a></li>
+            <li class="navegacao__item"><a href="login.html" class="navegacao__link">Login</a></li>
+        </ul>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Menu">
+        ☰
+    </button>
+
+    <!-- Conteúdo Principal - Produtos -->
+    <main class="principal produtos-page">
+        <div class="page-header">
+            <h2 class="titulo-secao">Nossas Coleções Exclusivas</h2>
+            <p class="texto intro-text">Descubra peças únicas que combinam elegância e sofisticação para complementar seu estilo.</p>
+        </div>
+        
+        </div>
+        
+        <div class="container-produtos">
+            <div class="produto" data-categoria="colares">
+                <div class="produto-imagem-container">
+                    <img src="imagens/colae.webp" alt="Colar Pérola" class="produto__imagem">
+                    <div class="produto-overlay">
+                        <button class="btn-detalhes">Ver Detalhes</button>
+                        <button class="btn-comprar">Comprar Agora</button>
+                        <button class="btn-editar-desejo">Adicionar na Lista de Desejos</button>
+                    </div>
+                    <span class="produto-tag">Mais Vendido</span>
+                </div>
+                <div class="produto-info">
+                    <h3 class="produto__nome">Colar de Pérolas Elegante</h3>
+                    <p class="produto__descricao">Elegante colar com pérolas cultivadas e detalhes em prata banhada a ouro.</p>
+                    <div class="produto-avaliacao">
+                        <div class="estrelas">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="avaliacao-texto">(42 avaliações)</span>
+                    </div>
+                    <div class="produto-preco-container">
+                        <span class="produto__preco">R$ 129,90</span>
+                        <span class="produto-preco-parcelado">ou 3x de R$ 43,30</span>
+                    </div>
+                    <a href="#" class="botao botao-produto">
+                        <i class="fas fa-shopping-cart"></i> Adicionar ao Carrinho
+                    </a>
+                </div>
+            </div>
+            
+            <div class="produto" data-categoria="brincos">
+                <div class="produto-imagem-container">
+                    <img src="imagens/1114516_par-de-brincos-florais-com-prasiolitas-e-70-diamantes-joias-vip_z4_637043103881540416.webp" alt="Brinco Flor" class="produto__imagem"> 
+                    <div class="produto-overlay">
+                        <button class="btn-detalhes">Ver Detalhes</button>
+                        <button class="btn-comprar">Comprar Agora</button>
+                        <button class="btn-editar-desejo">Adicionar na Lista de Desejos</button>
+                    </div>
+                </div>
+                <div class="produto-info">
+                    <h3 class="produto__nome">Brincos Florais Prateados</h3>  
+                    <p class="produto__descricao">Delicados brincos com design floral em prata banhada a ródio.</p>
+                    <div class="produto-avaliacao">
+                        <div class="estrelas">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <span class="avaliacao-texto">(28 avaliações)</span>
+                    </div>
+                    <div class="produto-preco-container">
+                        <span class="produto__preco">R$ 89,90</span>
+                        <span class="produto-preco-parcelado">ou 2x de R$ 44,95</span>
+                    </div>
+                    <a href="#" class="botao botao-produto">
+                        <i class="fas fa-shopping-cart"></i> Adicionar ao Carrinho
+                    </a>
+                </div>
+            </div>
+            
+            <div class="produto" data-categoria="pulseiras">
+                <div class="produto-imagem-container">
+                    <img src="imagens/0-main-925-prata-esterlina-infinity-pulseiras-para-mulheres-ajustavel-amizade-brilho-cz-pulseiras-amp-bangles-presente-de-casamento2-a472e23b934cc89a9c16726709866734-640-0.png" alt="Pulseira Infinity" class="produto__imagem">
+                    <div class="produto-overlay">
+                        <button class="btn-detalhes">Ver Detalhes</button>
+                        <button class="btn-comprar">Comprar Agora</button>
+                        <button class="btn-editar-desejo">Adicionar na Lista de Desejos</button>
+                    </div>
+                    <span class="produto-tag novo">Novo</span>
+                </div>
+                <div class="produto-info">
+                    <h3 class="produto__nome">Pulseira Infinity Dourada</h3>
+                    <p class="produto__descricao">Pulseira com design infinito em prata banhada a ouro rose.</p>
+                    <div class="produto-avaliacao">
+                        <div class="estrelas">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="avaliacao-texto">(56 avaliações)</span>
+                    </div>
+                    <div class="produto-preco-container">
+                        <span class="produto__preco">R$ 79,90</span>
+                        <span class="produto-preco-parcelado">ou 2x de R$ 39,95</span>
+                    </div>
+                    <a href="#" class="botao botao-produto">
+                        <i class="fas fa-shopping-cart"></i> Adicionar ao Carrinho
+                    </a>
+                </div>
+            </div>
+            
+            <div class="produto" data-categoria="aneis">
+                <div class="produto-imagem-container">
+                    <img src="imagens/anel-cora-o-vazado-tres-zirconias-banho-de-ouro-18k-unifp9w8pb.webp" alt="Anel Coração" class="produto__imagem">
+                    <div class="produto-overlay">
+                        <button class="btn-detalhes">Ver Detalhes</button>
+                        <button class="btn-comprar">Comprar Agora</button>
+                        <button class="btn-editar-desejo">Adicionar na Lista de Desejos</button>
+                    </div>
+                    <span class="produto-tag promocao">-15%</span>
+                </div>
+                <div class="produto-info">
+                    <h3 class="produto__nome">Anel Coração com Zircônias</h3>
+                    <p class="produto__descricao">Anel com detalhe em formato de coração e zircônias incrustadas.</p>
+                    <div class="produto-avaliacao">
+                        <div class="estrelas">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="avaliacao-texto">(37 avaliações)</span>
+                    </div>
+                    <div class="produto-preco-container">
+                        <span class="produto-preco-original">R$ 129,90</span>
+                        <span class="produto__preco">R$ 109,90</span>
+                        <span class="produto-preco-parcelado">ou 3x de R$ 36,63</span>
+                    </div>
+                    <a href="#" class="botao botao-produto">
+                        <i class="fas fa-shopping-cart"></i> Adicionar ao Carrinho
+                    </a>
+                </div>
+            </div>
+
+            <!-- Produtos adicionais para demonstração -->
+            <div class="produto" data-categoria="colares">
+                <div class="produto-imagem-container">
+                    <img src="imagens/colae.webp" alt="Colar Pérola" class="produto__imagem">
+                    <div class="produto-overlay">
+                        <button class="btn-detalhes">Ver Detalhes</button>
+                        <button class="btn-comprar">Comprar Agora</button>
+                        <button class="btn-editar-desejo">Adicionar na Lista de Desejos</button>
+                    </div>
+                </div>
+                <div class="produto-info">
+                    <h3 class="produto__nome">Colar Prata com Pedra Azul</h3>
+                    <p class="produto__descricao">Colar em prata sterling com pedra azul natural e fecho de segurança.</p>
+                    <div class="produto-avaliacao">
+                        <div class="estrelas">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <span class="avaliacao-texto">(19 avaliações)</span>
+                    </div>
+                    <div class="produto-preco-container">
+                        <span class="produto__preco">R$ 149,90</span>
+                        <span class="produto-preco-parcelado">ou 4x de R$ 37,48</span>
+                    </div>
+                    <a href="#" class="botao botao-produto">
+                        <i class="fas fa-shopping-cart"></i> Adicionar ao Carrinho
+                    </a>
+                </div>
+            </div>
+
+            <div class="produto" data-categoria="brincos">
+                <div class="produto-imagem-container">
+                    <img src="imagens/1114516_par-de-brincos-florais-com-prasiolitas-e-70-diamantes-joias-vip_z4_637043103881540416.webp" alt="Brinco Flor" class="produto__imagem"> 
+                    <div class="produto-overlay">
+                        <button class="btn-detalhes">Ver Detalhes</button>
+                        <button class="btn-comprar">Comprar Agora</button>
+                        <button class="btn-editar-desejo">Adicionar na Lista de Desejos</button>
+            </div>
+                </div>
+                <div class="produto-info">
+                    <h3 class="produto__nome">Brincos Bolinha Dourados</h3>  
+                    <p class="produto__descricao">Brincos minimalistas em ouro rose com fechamento de segurança.</p>
+                    <div class="produto-avaliacao">
+                        <div class="estrelas">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="avaliacao-texto">(64 avaliações)</span>
+                    </div>
+                    <div class="produto-preco-container">
+                        <span class="produto__preco">R$ 69,90</span>
+                        <span class="produto-preco-parcelado">ou 2x de R$ 34,95</span>
+                    </div>
+                    <a href="#" class="botao botao-produto">
+                        <i class="fas fa-shopping-cart"></i> Adicionar ao Carrinho
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navegação de páginas -->
+        <div class="paginacao">
+            <button class="pagina-btn disabled"><i class="fas fa-chevron-left"></i></button>
+            <button class="pagina-btn active">1</button>
+            <button class="pagina-btn">2</button>
+            <button class="pagina-btn">3</button>
+            <button class="pagina-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <section class="lista-desejos-section">
+            <h2 class="titulo-secao">📋 Minha Lista de Desejos</h2>
+            
+            <div class="lista-desejos-form">
+                <input type="text" id="desejoInput" placeholder="Adicionar produto desejado..." class="lista-desejos-input">
+                <button onclick="adicionarDesejo()" class="botao">➕ Adicionar</button>
+            </div>
+            
+            <div id="listaDesejos" class="lista-desejos-lista"></div>
+            
+            <div id="listaDesejosMensagem" class="lista-desejos-mensagem"></div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <p class="texto">&copy; 2025 Sofia-Semijoias - Semi Joias. Todos os direitos reservados.</p>
+        <div class="rodape__redes-sociais">
+            <a href="#" class="rodape__link-social"><img src="imagens/124010.png" alt="Facebook" class="rodape__icone-social"></a>
+            <a href="#" class="rodape__link-social"><img src="imagens/2111463.png" alt="Instagram" class="rodape__icone-social"></a>
+            <a href="#" class="rodape__link-social"><img src="imagens/220236.png" alt="WhatsApp" class="rodape__icone-social"></a>
+        </div>
+    </footer>
+
+    <!-- JavaScript para funcionalidades dos produtos -->
+    <script>
+        // Filtros de categoria
+        document.querySelectorAll('.filtro-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                // Remove a classe active de todos os botões
+                document.querySelectorAll('.filtro-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+                
+                // Adiciona a classe active ao botão clicado
+                this.classList.add('active');
+                
+                const categoria = this.getAttribute('data-categoria');
+                
+                // Filtra os produtos
+                document.querySelectorAll('.produto').forEach(produto => {
+                    if (categoria === 'todos' || produto.getAttribute('data-categoria') === categoria) {
+                        produto.style.display = 'block';
+                    } else {
+                        produto.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Efeito de hover nas imagens dos produtos
+        document.querySelectorAll('.produto-imagem-container').forEach(container => {
+            container.addEventListener('mouseenter', function() {
+                this.querySelector('.produto-overlay').style.opacity = '1';
+            });
+            
+            container.addEventListener('mouseleave', function() {
+                this.querySelector('.produto-overlay').style.opacity = '0';
+            });
+        });
+
+        // Funcionalidade dos botões de overlay
+        document.querySelectorAll('.btn-detalhes').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                alert('Funcionalidade de detalhes em desenvolvimento');
+            });
+        });
+
+        document.querySelectorAll('.btn-comprar').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                alert('Produto adicionado ao carrinho!');
+            });
+        });
+
+        // Funcionalidade de paginação
+        document.querySelectorAll('.pagina-btn:not(.disabled)').forEach(btn => {
+            btn.addEventListener('click', function() {
+                if (!this.classList.contains('active')) {
+                    document.querySelector('.pagina-btn.active').classList.remove('active');
+                    this.classList.add('active');
+                    // Aqui viria a lógica para carregar a página correspondente
+                }
+            });
+        });
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navList = document.querySelector('.navegacao__lista');
+    
+            menuToggle.addEventListener('click', function() {
+                navList.classList.toggle('navegacao__lista--ativo');
+                menuToggle.textContent = navList.classList.contains('navegacao__lista--ativo') ? '✕' : '☰';
+            });
+    
+            // Fecha o menu ao clicar em um link
+            document.querySelectorAll('.navegacao__link').forEach(link => {
+                link.addEventListener('click', function() {
+                    if (window.innerWidth <= 768) {
+                        navList.classList.remove('navegacao__lista--ativo');
+                        menuToggle.textContent = '☰';
+                    }
+                });
+            });
+        });
+    </script>
+
+    <script>
+        function updateScreenSize() {
+            const widthElement = document.getElementById('width');
+            const heightElement = document.getElementById('height');
+            
+            // Obter dimensões atuais
+            const width = window.innerWidth;
+            const height = window.innerHeight;
+            
+            // Atualizar o conteúdo dos elementos
+            widthElement.textContent = width;
+            heightElement.textContent = height;
+        }
+
+        // Atualizar quando a página carrega
+        window.addEventListener('load', updateScreenSize);
+        
+        // Atualizar quando a janela é redimensionada
+        window.addEventListener('resize', updateScreenSize);
+    </script>
+
+    <script>
+        // Elementos
+        const darkModeToggle = document.getElementById('dark-mode-toggle');
+        const body = document.body;
+
+        // Verifica preferência do usuário/sistema
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const savedMode = localStorage.getItem('darkMode');
+
+        // Ativa modo escuro se preferido ou salvo
+        if (savedMode === 'enabled' || (prefersDark && savedMode !== 'disabled')) {
+            body.classList.add('modo-escuro');
+            darkModeToggle.textContent = '🌞';
+        }
+
+        // Alternar modo
+        darkModeToggle.addEventListener('click', () => {
+            body.classList.toggle('modo-escuro');
+            const isDark = body.classList.contains('modo-escuro');
+            
+            darkModeToggle.textContent = isDark ? '🌞' : '🌓';
+            localStorage.setItem('darkMode', isDark ? 'enabled' : 'disabled');
+        });
+    </script>
+
+    <script>
+    
+    </script>
+
+
+
+</body>
+</html>
